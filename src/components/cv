@@ -1,0 +1,18 @@
+    <div className="cards w-[250px]">
+        <div className="card bg-slate-300 flex justify-center">
+            <div className="image w-[200px]">
+                            <img src={myImg} alt="" />
+            </div>
+            <div className='bg-white m-1 rounded-md p-2'>
+<div className="namebtn flex gap-3 items-center">
+    <p className='font-bold text-xl'>Story book</p>
+   <button className='rounded-xl px-2 border border-s-white bg-pink-600 text-white'>Free</button>
+</div>
+<p>title Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit, voluptate?</p>
+<div className="btns flex justify-between">
+    <button className='rounded-xl px-1 border border-s-black bg-white text-black'>0$</button>
+    <button className='rounded-xl px-2 border border-s-gray-300 bg-white text-black text-xl'>Buy now</button>
+</div>
+</div>
+        </div>
+    </div>

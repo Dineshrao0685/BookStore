@@ -1,0 +1,58 @@
+[
+    {
+        "id":1,
+        "name":"story book",
+        "title" : "These books user can access without ligin on the page.these books are free",
+        "price":0,
+        "category":"Free",
+        "image": "https://pngimg.com/uploads/book/book_PNG51109.png"
+    },
+    {
+        "id":2,
+        "name":"Food book",
+        "title" : "These books user can access without ligin on the page.these books are free",
+        "price":0,
+        "category":"Free",
+         "image": "https://pngimg.com/uploads/book/book_PNG51109.png"
+    },
+    {
+        "id":3,
+        "name":"Food book",
+        "title" : "These books user can access without ligin on the page.these books are free",
+        "price":100,
+        "category":"Library",
+        "image": "https://tse4.mm.bing.net/th/id/OIP.4QY1_z2gNBFEvf3bv-BnvgHaJW?cb=thfc1&rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+        "id":4,
+        "name":"story book",
+        "title" : "These books user can access without ligin on the page.these books are free",
+        "price":0,
+        "category":"Free",
+        "image": "https://pngimg.com/uploads/book/book_PNG51109.png"
+    },
+    {
+        "id":5,
+        "name":"Music book",
+        "title" : "These books user can access without ligin on the page.these books are free",
+        "price":50,
+        "category":"Free",
+         "image": "https://pngimg.com/uploads/book/book_PNG51109.png"
+    },
+    {
+        "id":6,
+        "name":"Music book",
+        "title" : "These books user can access without ligin on the page.these books are free",
+        "price":50,
+        "category":"Free",
+         "image": "https://pngimg.com/uploads/book/book_PNG51109.png"
+    },
+    {
+        "id":7,
+        "name":"Music book",
+        "title" : "These books user can access without ligin on the page.these books are free",
+        "price":50,
+        "category":"Free",
+         "image": "https://pngimg.com/uploads/book/book_PNG51109.png"
+    }
+]
